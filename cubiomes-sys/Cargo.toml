@@ -10,7 +10,7 @@ edition = "2024"
 [build-dependencies]
 bindgen = { version = "0.72.1", features = ["runtime", "logging", "prettyplease"], default-features = false }
 cc = "1.2.43"
-cmake = "0.1.54"
+cmake = "0.1.56"
 
 [dev-dependencies]
 rstest = "0.26.1"
